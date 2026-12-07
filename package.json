@@ -1,0 +1,1 @@
+{"description":"Lantern Cup — a five-a-side soccer game for make.fun's best soccer game bounty","name":"lantern-cup","private":true,"scripts":{"handin":"mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts","serve":"node serve.ts","test":"node tests/logic-tests.mjs"},"type":"module","version":"1.0.0"}
